@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .result-box {
+            max-width: 500px;
+            margin: 100px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .result-box h1 {
+            color: #f2796e;
+            margin-bottom: 20px;
+        }
+        .result-box p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .result-box a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #f2796e;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        body {
+            background: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+        <h1>Данные из формы</h1>
+        <p><strong>Username:</strong> <span id="out-username"></span></p>
+        <p><strong>Email:</strong> <span id="out-email"></span></p>
+        <p><strong>Password:</strong> <span id="out-password"></span></p>
+        <a href="index.html">Назад к форме</a>
+    </div>
+
+    <script>
+        document.getElementById("out-username").textContent =
+            localStorage.getItem("username") || "—";
+        document.getElementById("out-email").textContent =
+            localStorage.getItem("email") || "—";
+        document.getElementById("out-password").textContent =
+            localStorage.getItem("password") || "—";
+    </script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Form Validation</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Левая часть -->
+        <div class="content">
+            <div class="logo">
+                <img src="https://cdn-icons-png.flaticon.com/512/3059/3059518.png" alt="logo" width="60" />
+            </div>
+
+            <div class="image"></div>
+
+            <div class="text">
+                Start for free & get <br />
+                attractive offers today !
+            </div>
+        </div>
+
+        <!-- Форма -->
+        <form id="form">
+            <div class="title">Sign In</div>
+
+            <!-- USERNAME -->
+            <div>
+                <label for="username">User Name</label>
+                <i class="fas fa-user"></i>
+
+                <input
+                    type="text"
+                    name="username"
+                    id="username"
+                    placeholder="Joy Shaheb"
+                />
+
+                <i class="fas fa-exclamation-circle failure-icon"></i>
+                <i class="far fa-check-circle success-icon"></i>
+
+                <div class="error"></div>
+            </div>
+
+            <!-- EMAIL -->
+            <div>
+                <label for="email">Email</label>
+                <i class="far fa-envelope"></i>
+
+                <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="abc@gmail.com"
+                />
+
+                <i class="fas fa-exclamation-circle failure-icon"></i>
+                <i class="far fa-check-circle success-icon"></i>
+
+                <div class="error"></div>
+            </div>
+
+            <!-- PASSWORD -->
+            <div>
+                <label for="password">Password</label>
+                <i class="fas fa-lock"></i>
+
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    placeholder="Password here"
+                />
+
+                <i class="fas fa-exclamation-circle failure-icon"></i>
+                <i class="far fa-check-circle success-icon"></i>
+
+                <div class="error"></div>
+            </div>
+
+            <!-- ПРОВЕРКА СЛОЖНОСТИ ПАРОЛЯ (как на скрине) -->
+            <div class="password-rules" id="passwordRules">
+                <p><strong>Password must contain the following:</strong></p>
+                <p id="rule-lower" class="rule invalid">✗ A lowercase letter</p>
+                <p id="rule-upper" class="rule invalid">✗ A capital (uppercase) letter</p>
+                <p id="rule-number" class="rule invalid">✗ A number</p>
+                <p id="rule-length" class="rule invalid">✗ Minimum 8 characters</p>
+            </div>
+
+            <!-- CONFIRM PASSWORD (задание 2) -->
+            <div>
+                <label for="confirmPassword">Confirm Password</label>
+                <i class="fas fa-lock"></i>
+
+                <input
+                    type="password"
+                    name="confirmPassword"
+                    id="confirmPassword"
+                    placeholder="Confirm password here"
+                />
+
+                <i class="fas fa-exclamation-circle failure-icon"></i>
+                <i class="far fa-check-circle success-icon"></i>
+
+                <div class="error"></div>
+            </div>
+
+            <!-- КНОПКА SUBMIT -->
+            <button id="btn" type="submit">Submit</button>
+
+            <!-- КНОПКА SEND (задание 3) -->
+            <button type="button" id="sendBtn" onclick="sendMail()">Send</button>
+        </form>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
